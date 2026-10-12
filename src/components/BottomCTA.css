@@ -1,0 +1,93 @@
+.bottom-cta-section {
+  padding: 60px 0 100px;
+  background-color: #f8fafc;
+}
+
+.dark-cta-card {
+  background: linear-gradient(135deg, #0b0f19 0%, #111827 100%);
+  border-radius: var(--border-radius-xl);
+  padding: 80px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.4);
+}
+
+.dark-cta-card::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 300px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 94, 0, 0.25) 0%,
+    rgba(0, 0, 0, 0) 70%
+  );
+  pointer-events: none;
+}
+
+.cta-heading {
+  font-size: 3.25rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 16px;
+  letter-spacing: -1px;
+}
+
+.cta-subheading {
+  font-size: 1.15rem;
+  color: #94a3b8;
+  max-width: 540px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.cta-store-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .dark-cta-card {
+    padding: 50px 24px;
+  }
+
+  .cta-heading {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dark-cta-card {
+    padding: 36px 16px;
+    border-radius: var(--border-radius-lg);
+  }
+
+  .cta-heading {
+    font-size: 1.85rem;
+  }
+
+  .cta-subheading {
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+  }
+
+  .hero-store-buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .hero-store-buttons .store-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

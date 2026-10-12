@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Trust / Stats Section - Clean, Premium & Modern Light Theme
+   ========================================================================== */
+
+.stats-section {
+  position: relative;
+  padding: 60px 0;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 50%, #FFF9F5 100%);
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+  color: #0F172A;
+  overflow: hidden;
+}
+
+/* Subtle Ambient Glow */
+.stats-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(255, 94, 0, 0.06) 0%, rgba(255, 94, 0, 0) 70%);
+  pointer-events: none;
+  filter: blur(50px);
+}
+
+.stats-header-tag {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #64748B;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.stats-header-tag::before,
+.stats-header-tag::after {
+  content: "";
+  display: inline-block;
+  width: 36px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #CBD5E1, transparent);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 26px 20px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.04), 0 0 0 1px rgba(0, 0, 0, 0.01);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 94, 0, 0.35);
+  box-shadow: 0 20px 35px -10px rgba(255, 94, 0, 0.12), 0 0 0 1px rgba(255, 94, 0, 0.2);
+}
+
+.stat-value {
+  font-size: 2.85rem;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  line-height: 1;
+  color: #0F172A;
+  transition: color 0.25s ease;
+}
+
+.stat-card:hover .stat-value {
+  color: #FF5E00;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #64748B;
+  letter-spacing: 0.2px;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .stat-value {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-section {
+    padding: 44px 0;
+  }
+
+  .stats-header-tag {
+    font-size: 0.7rem;
+    letter-spacing: 1.2px;
+    margin-bottom: 24px;
+  }
+
+  .stat-card {
+    padding: 20px 14px;
+    border-radius: 16px;
+  }
+
+  .stat-value {
+    font-size: 1.9rem;
+  }
+
+  .stat-label {
+    font-size: 0.825rem;
+  }
+}
