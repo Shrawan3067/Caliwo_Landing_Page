@@ -27,7 +27,7 @@ export default function PrivacySecurity() {
   ];
 
   return (
-    <section className="section-padding privacy-section">
+    <section id="privacy" className="section-padding privacy-section">
       <div className="container">
         <div className="privacy-container-box">
           {/* Centered Header */}
@@ -47,7 +47,7 @@ export default function PrivacySecurity() {
           </div>
 
           {/* Security Cards */}
-          <div className="privacy-grid">
+          <div id="security" className="privacy-grid">
             {cards.map((card, idx) => (
               <div key={idx} className="security-card">
                 <div className="security-icon-box">{card.icon}</div>

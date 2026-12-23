@@ -22,7 +22,7 @@ export default function AboutMission() {
   ];
 
   return (
-    <section className="section-padding about-section">
+    <section id="about" className="section-padding about-section">
       <div className="container">
         <div className="section-header text-center">
           <span className="badge-tag">ABOUT CALIWO</span>
